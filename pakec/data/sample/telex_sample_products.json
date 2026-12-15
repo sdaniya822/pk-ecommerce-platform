@@ -1,0 +1,485 @@
+{
+ "_README": "CLEARLY LABELLED SAMPLE DATA for development only. Prices are illustrative and were NOT collected from Telex. Use: python -m collectors.telex_collector --sample --date YYYY-MM-DD",
+ "records": [
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-001",
+   "product_name": "Samsung Galaxy A17 8GB/256GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "84999.00",
+   "original_price": "89999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+A17+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-002",
+   "product_name": "Samsung Galaxy A17 6GB/128GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "70999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+A17+6GB%2F128GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-003",
+   "product_name": "Samsung Galaxy A07 4GB/64GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "36999.00",
+   "original_price": "38999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+A07+4GB%2F64GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-004",
+   "product_name": "Samsung Galaxy A07 6GB/128GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "55999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": false,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+A07+6GB%2F128GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-005",
+   "product_name": "Samsung Galaxy A18 8GB/256GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "119999.00",
+   "original_price": "124999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+A18+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-006",
+   "product_name": "Samsung Galaxy A37 5G 8GB/256GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "129999.00",
+   "original_price": "139999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+A37+5G+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-007",
+   "product_name": "Samsung Galaxy A57 5G 8GB/256GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "172999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+A57+5G+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-008",
+   "product_name": "Samsung Galaxy S26 Ultra 12GB/256GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "389999.00",
+   "original_price": "409999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+S26+Ultra+12GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-009",
+   "product_name": "Samsung Galaxy S26 12GB/512GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "349999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+S26+12GB%2F512GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-010",
+   "product_name": "Samsung Galaxy S25 FE 8GB/256GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "289999.00",
+   "original_price": "309999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+S25+FE+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-011",
+   "product_name": "Samsung Galaxy Z Fold8 Ultra 12GB/512GB",
+   "brand": "Samsung",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "839999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Samsung+Galaxy+Z+Fold8+Ultra+12GB%2F512GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-012",
+   "product_name": "Apple iPhone 17 Pro Max 512GB",
+   "brand": "Apple",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "619999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Apple+iPhone+17+Pro+Max+512GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-013",
+   "product_name": "Apple iPhone 17 Pro 256GB",
+   "brand": "Apple",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "485000.00",
+   "original_price": "499999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Apple+iPhone+17+Pro+256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-014",
+   "product_name": "Apple iPhone 17 256GB",
+   "brand": "Apple",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "405000.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Apple+iPhone+17+256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-015",
+   "product_name": "Apple iPhone 16 128GB",
+   "brand": "Apple",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "339999.00",
+   "original_price": "354999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Apple+iPhone+16+128GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-016",
+   "product_name": "Apple iPhone 15 128GB",
+   "brand": "Apple",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "299999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": false,
+   "product_url": "https://www.telex.pk/search?q=Apple+iPhone+15+128GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-017",
+   "product_name": "Apple iPhone Air 256GB",
+   "brand": "Apple",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "425000.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Apple+iPhone+Air+256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-018",
+   "product_name": "Infinix Smart 20 4GB/128GB",
+   "brand": "Infinix",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "40999.00",
+   "original_price": "42999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Infinix+Smart+20+4GB%2F128GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-019",
+   "product_name": "Infinix Note 60 8GB/256GB",
+   "brand": "Infinix",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "112999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Infinix+Note+60+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-020",
+   "product_name": "Infinix Hot 60i 8GB/256GB",
+   "brand": "Infinix",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "46999.00",
+   "original_price": "49999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Infinix+Hot+60i+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-021",
+   "product_name": "Tecno Spark 40 8GB/256GB",
+   "brand": "Tecno",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "44999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Tecno+Spark+40+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-022",
+   "product_name": "Xiaomi Redmi Note 15 8GB/256GB",
+   "brand": "Xiaomi",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "79999.00",
+   "original_price": "84999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=Xiaomi+Redmi+Note+15+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-023",
+   "product_name": "vivo Y29 8GB/256GB",
+   "brand": "vivo",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "56999.00",
+   "original_price": null,
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=vivo+Y29+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  },
+  {
+   "source_name": "telex",
+   "product_id": "SAMPLE-024",
+   "product_name": "OPPO A6 8GB/256GB",
+   "brand": "OPPO",
+   "category": "Mobile Phones",
+   "seller_name": "SAMPLE DATA (not collected)",
+   "current_price": "61999.00",
+   "original_price": "64999.00",
+   "discount_percentage": null,
+   "availability": true,
+   "product_url": "https://www.telex.pk/search?q=OPPO+A6+8GB%2F256GB",
+   "product_sku": null,
+   "scrape_timestamp": "2026-12-07T00:00:00+00:00",
+   "source_category": "sample",
+   "sample": true,
+   "raw": {
+    "note": "Illustrative development record written by hand. NOT collected from telex.pk. Replace with real collected data before evaluation."
+   }
+  }
+ ]
+}

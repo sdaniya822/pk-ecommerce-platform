@@ -1,0 +1,20 @@
+# Local environments and credentials
+.venv/
+**/.venv/
+venv/
+**/venv/
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Python caches and test artifacts
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+
+# Machine-specific editor and assistant settings
+.vscode/
+.claude/
+.github/copilot-toolbox-mcp-skills-awareness.md

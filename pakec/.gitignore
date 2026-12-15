@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+venv/
+
+# generated data (raw snapshots are reproducible by re-collecting; keep the sample)
+data/raw/
+data/processed/
+data/rejected/
+data/quality/
+data/logs/
+!data/sample/
+
+database/warehouse.db
+database/warehouse.db-*
+airflow_home/
+spark-warehouse/
+metastore_db/
+derby.log

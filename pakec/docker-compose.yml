@@ -1,0 +1,30 @@
+# docker compose up --build
+#   Airflow UI  -> http://localhost:8080  (user: admin, password printed in `docker compose logs airflow`
+#                                          and stored in ./airflow_home/simple_auth_manager_passwords.json.generated
+#                                          or standalone_admin_password.txt)
+#   Dashboard   -> http://localhost:3000
+services:
+  airflow:
+    build: .
+    command: standalone            # scheduler + webserver + SQLite metadata DB (fine for a single-machine project)
+    env_file: .env
+    environment:
+      AIRFLOW_HOME: /opt/project/airflow_home
+      PROCESSING_ENGINE: spark
+    volumes:
+      - ./:/opt/project
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  dashboard:
+    build: .
+    entrypoint: ["python", "-m", "dashboard.app"]
+    env_file: .env
+    environment:
+      DASHBOARD_HOST: 0.0.0.0
+    volumes:
+      - ./:/opt/project            # reads database/warehouse.db read-only (mode=ro)
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
