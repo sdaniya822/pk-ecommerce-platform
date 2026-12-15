@@ -18,3 +18,11 @@ __pycache__/
 .vscode/
 .claude/
 .github/copilot-toolbox-mcp-skills-awareness.md
+
+# Legacy repository-generated data and databases
+data/raw/*
+!data/raw/.gitkeep
+warehouse.db
+*.db
+*.db-*
+*.pyc
